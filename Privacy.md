@@ -1,0 +1,17 @@
+## English
+KDJSQ is free software. We care about your privacy as much as you do. We don't share your data with anyone except for options syncing purposes. All user data usages are listed below.
+
+You don't have to trust me for this. Feel free to [read the source code](https://github.com/KDJSQ/KDJSQ) to see what exactly KDJSQ does, or consult an expert on this.
+
+### Proxy
+KDJSQ does not implement any proxy protocol. Instead, KDJSQ tells the browser about the proxy to use for each request and let the browser do its job. We don't modify any web request or response in any way. We don't insert ads or other scripts into pages. We promise that we won't send your request to any other server.
+
+KDJSQ does not provide proxy servers. We have no control over proxy servers you configure. It is your sole responsibility to ensure that those proxies are reliable. KDJSQ cannot prevent proxy servers from tracking you, inserting ads into web pages or doing other harm to you. Please contact your network operator or proxy server operator and check their privacy policy for proxy usage.
+
+### Syncing
+KDJSQ allows you to synchronize options across devices. Syncing is optional and can be disabled at any time at Options > Import/Export > Syncing.
+
+Syncing service is provided by [Chrome Sync](https://support.google.com/chrome/answer/165139?hl=en) which uploads data to Google. Chrome Sync also requires you to [sign in to Chrome](https://www.google.com/chrome/browser/signin.html), but KDJSQ does not have access to your account information during the process. Please check [Google Privacy Policy](https://www.google.com/policies/privacy/) on this.
+
+### Web Request Monitoring
+KDJSQ optionally allows you to show failed resources for each tab. If enabled in Options > General > Network Requests, KDJSQ will track web requests that fail to load and summarize them by tab and then domain and display them on extension badge and popup menu. The information is only processed shortly in memory for the sole purpose of this feature. We do not store web browsing activity locally or upload them to a remote server.
